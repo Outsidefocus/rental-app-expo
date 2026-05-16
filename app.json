@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "StayLux",
+    "slug": "staylux-rental",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A0E0A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.staylux.rental"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A0E0A"
+      },
+      "package": "com.staylux.rental"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-image-picker"
+    ]
+  }
+}
